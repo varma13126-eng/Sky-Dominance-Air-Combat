@@ -1,0 +1,6 @@
+{
+  "name": "Sky Dominator – Ultimate Air Combat",
+  "description": "A 3D open-world fighter jet combat game built for horizontal mobile and desktop play with 7 detailed jets, homing missiles, special warheads, dynamic weather, and naval, air, and ground enemies.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
